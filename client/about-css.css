@@ -1,0 +1,18 @@
+.about{
+    color: #c1a183;
+}
+.about-border
+{
+    color: #c1a183;
+}
+.border-head{
+    text-align: justify;
+    border: 1px solid;
+    margin: 25px;
+    padding: 25px;
+    border-color: #c1a183;
+    background-color: #fff;
+}
+.about-border-body{
+    background-color: #BC9979;
+}
